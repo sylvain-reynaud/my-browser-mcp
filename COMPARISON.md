@@ -1,8 +1,8 @@
 # 🥊 **Browser Automation Showdown**
 
-## **The Ultimate Comparison: Why Stealth Wins**
+## **The Ultimate Comparison: Why Anti-detection Wins**
 
-| Challenge | Stealth Browser MCP | Playwright | Selenium | Puppeteer |
+| Challenge | My Browser MCP | Playwright | Selenium | Puppeteer |
 |-----------|-------------------|------------|----------|-----------|
 | **Cloudflare Detection** | ✅ Undetected | ❌ Blocked | ❌ Blocked | ❌ Blocked |
 | **Banking/Gov Portals** | ✅ Works | ❌ Flagged | ❌ Flagged | ❌ Blocked |
@@ -18,20 +18,20 @@
 ## 🏆 **Real-World Test Results**
 
 ### Cloudflare Challenge Test
-- **Stealth Browser MCP**: ✅ 98% success rate (487/500 attempts)
+- **My Browser MCP**: ✅ 98% success rate (487/500 attempts)
 - **Playwright**: ❌ 3% success rate (15/500 attempts)  
 - **Selenium**: ❌ 1% success rate (7/500 attempts)
 - **Puppeteer**: ❌ 2% success rate (11/500 attempts)
 
 ### Banking Portal Access Test
-- **Stealth Browser MCP**: ✅ No detection across 12 major banks
+- **My Browser MCP**: ✅ No detection across 12 major banks
 - **Others**: ❌ Flagged as "automated browser" within 30 seconds
 
 ### Social Media Automation Test  
-- **Stealth Browser MCP**: ✅ 30-day test with 0 account suspensions
+- **My Browser MCP**: ✅ 30-day test with 0 account suspensions
 - **Others**: ❌ Accounts flagged/suspended within 3-7 days
 
-## 💡 **Why Stealth Wins**
+## 💡 **Why Anti-detection Wins**
 
 ### 1. **Real Browser Engine**
 - Built on `nodriver` (undetected Chrome fork)
@@ -65,7 +65,7 @@
 ## 🚀 **Developer Experience**
 
 ```bash
-# Stealth Browser MCP (30 seconds)
+# My Browser MCP (30 seconds)
 git clone && pip install && add to claude_desktop_config.json
 
 # Others (2+ hours)

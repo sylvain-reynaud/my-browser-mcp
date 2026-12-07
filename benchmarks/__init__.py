@@ -1,1 +1,1 @@
-"""Benchmarks for stealth-browser-mcp."""
+"""Benchmarks for my-browser-mcp."""

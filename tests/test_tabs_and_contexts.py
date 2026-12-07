@@ -9,9 +9,9 @@ sys.path.insert(0, str(ROOT / "src"))
 
 import nodriver as uc
 
-from stealth_browser_mcp.browser_manager import BrowserManager
-from stealth_browser_mcp.cdp_function_executor import CDPFunctionExecutor
-from stealth_browser_mcp.models import BrowserOptions
+from my_browser_mcp.browser_manager import BrowserManager
+from my_browser_mcp.cdp_function_executor import CDPFunctionExecutor
+from my_browser_mcp.models import BrowserOptions
 
 
 class FakeTab:

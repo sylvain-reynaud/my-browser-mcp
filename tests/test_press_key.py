@@ -8,8 +8,8 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from stealth_browser_mcp.dom_handler import DOMHandler
-from stealth_browser_mcp.key_definitions import (
+from my_browser_mcp.dom_handler import DOMHandler
+from my_browser_mcp.key_definitions import (
     MODIFIER_ALT,
     MODIFIER_CONTROL,
     MODIFIER_META,
@@ -18,7 +18,7 @@ from stealth_browser_mcp.key_definitions import (
     resolve_modifiers,
 )
 
-RUN_BROWSER_TESTS = os.getenv("STEALTH_BROWSER_TESTS", "").strip().lower() in {
+RUN_BROWSER_TESTS = os.getenv("MY_BROWSER_TESTS", "").strip().lower() in {
     "1", "true", "yes", "on"
 }
 
@@ -213,12 +213,12 @@ class PressKeyDispatchTests(unittest.IsolatedAsyncioTestCase):
 
 @unittest.skipUnless(
     RUN_BROWSER_TESTS,
-    "Set STEALTH_BROWSER_TESTS=1 to run tests that launch a real browser.",
+    "Set MY_BROWSER_TESTS=1 to run tests that launch a real browser.",
 )
 class PressKeyBrowserTests(unittest.IsolatedAsyncioTestCase):
     async def test_dispatched_events_are_trusted(self):
-        from stealth_browser_mcp.browser_manager import BrowserManager
-        from stealth_browser_mcp.models import BrowserOptions
+        from my_browser_mcp.browser_manager import BrowserManager
+        from my_browser_mcp.models import BrowserOptions
 
         manager = BrowserManager()
         instance = await manager.spawn_browser(

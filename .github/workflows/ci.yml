@@ -40,8 +40,8 @@ jobs:
           import glob, zipfile
           names = zipfile.ZipFile(glob.glob("dist/*.whl")[0]).namelist()
           top = {name.split("/")[0] for name in names if not name.split("/")[0].endswith(".dist-info")}
-          assert top == {"stealth_browser_mcp"}, top
-          scripts = [name for name in names if name.startswith("stealth_browser_mcp/js/") and name.endswith(".js")]
+          assert top == {"my_browser_mcp"}, top
+          scripts = [name for name in names if name.startswith("my_browser_mcp/js/") and name.endswith(".js")]
           assert len(scripts) >= 5, scripts
           print(f"{len(names)} entries, {len(scripts)} js assets")
           PY
@@ -49,6 +49,6 @@ jobs:
         working-directory: ${{ runner.temp }}
         run: |
           pipx install --python "$(which python)" "$GITHUB_WORKSPACE"/dist/*.whl
-          stealth-browser-mcp --list-sections
-          browserstealthmcp --list-sections > /dev/null
-          "$(pipx environment --value PIPX_LOCAL_VENVS)/browserstealthmcp/bin/python" -c "from stealth_browser_mcp import element_cloner, paths; assert paths.source_checkout_root() is None; assert (element_cloner.JS_DIR / 'extract_structure.js').is_file(); print(paths.clone_output_dir())"
+          my-browser-mcp --list-sections
+          mybrowsermcp --list-sections > /dev/null
+          "$(pipx environment --value PIPX_LOCAL_VENVS)/mybrowsermcp/bin/python" -c "from my_browser_mcp import element_cloner, paths; assert paths.source_checkout_root() is None; assert (element_cloner.JS_DIR / 'extract_structure.js').is_file(); print(paths.clone_output_dir())"

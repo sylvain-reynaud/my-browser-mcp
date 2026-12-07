@@ -3,7 +3,7 @@ requires = ["hatchling>=1.26"]
 build-backend = "hatchling.build"
 
 [project]
-name = "browserstealthmcp"
+name = "mybrowsermcp"
 dynamic = ["version"]
 description = "Ultimate undetectable browser automation MCP server with CDP-level access"
 readme = "README.md"
@@ -31,8 +31,8 @@ dependencies = [
 ]
 
 [project.scripts]
-stealth-browser-mcp = "stealth_browser_mcp.server:main"
-browserstealthmcp = "stealth_browser_mcp.server:main"
+my-browser-mcp = "my_browser_mcp.server:main"
+mybrowsermcp = "my_browser_mcp.server:main"
 
 # Development dependencies (optional)
 [project.optional-dependencies]
@@ -52,10 +52,10 @@ Repository = "https://github.com/vibheksoni/stealth-browser-mcp.git"
 Issues = "https://github.com/vibheksoni/stealth-browser-mcp/issues"
 
 [tool.hatch.version]
-path = "src/stealth_browser_mcp/__init__.py"
+path = "src/my_browser_mcp/__init__.py"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/stealth_browser_mcp"]
+packages = ["src/my_browser_mcp"]
 
 [tool.hatch.build.targets.sdist]
 include = ["src", "tests", "README.md", "LICENSE", "CHANGELOG.md", "requirements.txt"]

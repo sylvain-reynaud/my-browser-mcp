@@ -9,7 +9,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 import nodriver as uc
 
-from stealth_browser_mcp import input_actions
+from my_browser_mcp import input_actions
 
 
 class RecordingTab:

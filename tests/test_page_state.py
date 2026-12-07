@@ -9,10 +9,10 @@ sys.path.insert(0, str(ROOT / "src"))
 
 import nodriver as uc
 
-from stealth_browser_mcp.browser_manager import BrowserManager
-from stealth_browser_mcp.models import PageState
+from my_browser_mcp.browser_manager import BrowserManager
+from my_browser_mcp.models import PageState
 
-RUN_BROWSER_TESTS = os.getenv("STEALTH_BROWSER_TESTS", "").strip().lower() in {
+RUN_BROWSER_TESTS = os.getenv("MY_BROWSER_TESTS", "").strip().lower() in {
     "1",
     "true",
     "yes",
@@ -147,11 +147,11 @@ class GetPageStateTests(unittest.TestCase):
 
 @unittest.skipUnless(
     RUN_BROWSER_TESTS,
-    "Set STEALTH_BROWSER_TESTS=1 to run tests that launch a real browser.",
+    "Set MY_BROWSER_TESTS=1 to run tests that launch a real browser.",
 )
 class GetPageStateBrowserTests(unittest.TestCase):
     def test_real_page_state(self):
-        from stealth_browser_mcp.models import BrowserOptions
+        from my_browser_mcp.models import BrowserOptions
 
         async def run():
             manager = BrowserManager()

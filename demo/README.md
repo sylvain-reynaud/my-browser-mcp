@@ -43,8 +43,8 @@ Claude: *Spawns browser → Extracts 2,838 CSS properties → Generates producti
 
 ## 📊 **Comparison Videos**
 
-- [ ] "Stealth vs Playwright: Cloudflare Challenge"
-- [ ] "Stealth vs Selenium: Banking Portal Test" 
+- [ ] "Anti-detection vs Playwright: Cloudflare Challenge"
+- [ ] "Anti-detection vs Selenium: Banking Portal Test" 
 - [ ] "88 Tools in 3 Minutes: Full Feature Demo"
 - [ ] "AI Agent Clones Airbnb Homepage in Real-Time"
 

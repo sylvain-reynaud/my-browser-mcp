@@ -1,6 +1,6 @@
 ## Contributing
 
-Thanks for your interest in improving Stealth Browser MCP. We welcome issues and PRs from the community.
+Thanks for your interest in improving My Browser MCP. We welcome issues and PRs from the community.
 
 ### Ways to contribute
 
@@ -28,9 +28,9 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-3. Run the server: `python src/server.py`. Code lives in the `stealth_browser_mcp` package under `src/stealth_browser_mcp/`, and `pip install -e .` also gives you the `stealth-browser-mcp` command.
-4. Run the tests: `python -m unittest discover -s tests -v`. Set `STEALTH_BROWSER_TESTS=1` to include tests that launch a real browser.
-5. If your change can affect detection, run the stealth benchmark before and after: `python -m benchmarks.stealth run --mode headed`. See [STEALTH_TESTS.md](STEALTH_TESTS.md) for targets and statuses.
+3. Run the server: `python src/server.py`. Code lives in the `my_browser_mcp` package under `src/my_browser_mcp/`, and `pip install -e .` also gives you the `my-browser-mcp` command.
+4. Run the tests: `python -m unittest discover -s tests -v`. Set `MY_BROWSER_TESTS=1` to include tests that launch a real browser.
+5. If your change can affect detection, run the anti-detection benchmark before and after: `python -m benchmarks.anti_detection run --mode headed`. See [ANTI_DETECTION_TESTS.md](ANTI_DETECTION_TESTS.md) for targets and statuses.
 
 ### Pull request guidelines
 

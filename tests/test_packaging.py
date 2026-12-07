@@ -9,8 +9,8 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from stealth_browser_mcp import element_cloner, file_upload_security, paths
-from stealth_browser_mcp import server
+from my_browser_mcp import element_cloner, file_upload_security, paths
+from my_browser_mcp import server
 
 try:
     import tomllib
@@ -23,7 +23,7 @@ class InstalledLayoutTests(unittest.TestCase):
         self.directory = tempfile.TemporaryDirectory()
         self.addCleanup(self.directory.cleanup)
         self.base = Path(self.directory.name)
-        package_dir = self.base / "site-packages" / "stealth_browser_mcp"
+        package_dir = self.base / "site-packages" / "my_browser_mcp"
         package_dir.mkdir(parents=True)
         self.patches = [
             mock.patch.object(paths, "PACKAGE_DIR", package_dir),
@@ -65,7 +65,7 @@ class CheckoutLayoutTests(unittest.TestCase):
 
 class PackageContentsTests(unittest.TestCase):
     def test_every_js_template_is_package_data(self):
-        source = (ROOT / "src" / "stealth_browser_mcp" / "element_cloner.py").read_text(encoding="utf-8")
+        source = (ROOT / "src" / "my_browser_mcp" / "element_cloner.py").read_text(encoding="utf-8")
         templates = set(re.findall(r"'(\w+\.js)'", source))
         self.assertTrue(templates)
         for name in templates:
@@ -85,8 +85,8 @@ class PackageContentsTests(unittest.TestCase):
     @unittest.skipIf(tomllib is None, "tomllib needs Python 3.11")
     def test_console_script_points_at_main(self):
         project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))
-        self.assertEqual(project["project"]["scripts"]["stealth-browser-mcp"], "stealth_browser_mcp.server:main")
-        self.assertEqual(project["tool"]["hatch"]["build"]["targets"]["wheel"]["packages"], ["src/stealth_browser_mcp"])
+        self.assertEqual(project["project"]["scripts"]["my-browser-mcp"], "my_browser_mcp.server:main")
+        self.assertEqual(project["tool"]["hatch"]["build"]["targets"]["wheel"]["packages"], ["src/my_browser_mcp"])
         for requirement in project["project"]["dependencies"]:
             self.assertNotIn("@", requirement, "PyPI rejects direct URL dependencies")
 
