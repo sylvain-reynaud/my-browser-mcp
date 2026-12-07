@@ -46,10 +46,10 @@ dev = [
 
 # Repository metadata
 [project.urls]
-Homepage = "https://github.com/vibheksoni/stealth-browser-mcp"
-Documentation = "https://github.com/vibheksoni/stealth-browser-mcp#readme"
-Repository = "https://github.com/vibheksoni/stealth-browser-mcp.git"
-Issues = "https://github.com/vibheksoni/stealth-browser-mcp/issues"
+Homepage = "https://github.com/sylvain-reynaud/my-browser-mcp"
+Documentation = "https://github.com/sylvain-reynaud/my-browser-mcp#readme"
+Repository = "https://github.com/sylvain-reynaud/my-browser-mcp.git"
+Issues = "https://github.com/sylvain-reynaud/my-browser-mcp/issues"
 
 [tool.hatch.version]
 path = "src/my_browser_mcp/__init__.py"
