@@ -9,7 +9,7 @@
 Navigate Cloudflare challenges, anti-bot checks, and login walls with real Chrome-family browser instances powered by [nodriver](https://github.com/ultrafunkamsterdam/nodriver), Chrome DevTools Protocol, and [FastMCP](https://github.com/jlowin/fastmcp).
 
 [![MCP](https://img.shields.io/badge/MCP-Compatible-blue?style=flat-square)](https://modelcontextprotocol.io)
-[![PyPI](https://img.shields.io/pypi/v/mybrowsermcp?style=flat-square)](https://pypi.org/project/mybrowsermcp/)
+[![PyPI](https://img.shields.io/pypi/v/my-browser-mcp?style=flat-square)](https://pypi.org/project/my-browser-mcp/)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square)](https://github.com/vibheksoni/stealth-browser-mcp/blob/master/pyproject.toml)
 [![Stars](https://img.shields.io/github/stars/vibheksoni/stealth-browser-mcp?style=flat-square)](https://github.com/vibheksoni/stealth-browser-mcp/stargazers)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](https://github.com/vibheksoni/stealth-browser-mcp/blob/master/LICENSE)
@@ -108,10 +108,10 @@ Requires Python 3.10+ and Chrome, Chromium, or Microsoft Edge.
 **With pipx (recommended):**
 
 ```bash
-pipx install mybrowsermcp
+pipx install my-browser-mcp
 ```
 
-This puts a `my-browser-mcp` command on your `PATH`. Upgrade with `pipx upgrade mybrowsermcp`. `uvx mybrowsermcp` runs it without installing. To run the latest commit instead of a release, use `pipx install git+https://github.com/vibheksoni/stealth-browser-mcp.git`.
+This puts a `my-browser-mcp` command on your `PATH`. Upgrade with `pipx upgrade my-browser-mcp`. `uvx my-browser-mcp` runs it without installing. To run the latest commit instead of a release, use `pipx install git+https://github.com/vibheksoni/stealth-browser-mcp.git`.
 
 **From a clone (for development):**
 
@@ -151,7 +151,7 @@ Or in any client's JSON config:
 }
 ```
 
-If your client cannot find the command, use the full path printed by `pipx list`. With uv you can skip the install and use `"command": "uvx", "args": ["mybrowsermcp"]`.
+If your client cannot find the command, use the full path printed by `pipx list`. With uv you can skip the install and use `"command": "uvx", "args": ["my-browser-mcp"]`.
 
 **From a clone with Claude Code CLI:**
 

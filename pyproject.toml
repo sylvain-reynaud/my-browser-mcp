@@ -3,7 +3,7 @@ requires = ["hatchling>=1.26"]
 build-backend = "hatchling.build"
 
 [project]
-name = "mybrowsermcp"
+name = "my-browser-mcp"
 dynamic = ["version"]
 description = "Ultimate undetectable browser automation MCP server with CDP-level access"
 readme = "README.md"
@@ -32,7 +32,6 @@ dependencies = [
 
 [project.scripts]
 my-browser-mcp = "my_browser_mcp.server:main"
-mybrowsermcp = "my_browser_mcp.server:main"
 
 # Development dependencies (optional)
 [project.optional-dependencies]
