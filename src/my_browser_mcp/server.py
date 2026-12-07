@@ -158,8 +158,7 @@ mcp = FastMCP(
     instructions="""
     This MCP server is an automated browser (nodriver, CDP-based) that you
     use the way a person sits in front of a browser: open a window, go to a
-    page, look at it, click, type, scroll, switch tabs. No human is operating
-    it; every action is carried out by the automation.
+    page, look at it, click, type, scroll, switch tabs.
 
     What you can do:
     - Open and close browser windows and tabs
