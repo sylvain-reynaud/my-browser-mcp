@@ -42,11 +42,11 @@ ENV PORT=8000
 
 # Health check for FastMCP HTTP server
 HEALTHCHECK --interval=30s --timeout=10s --start-period=5s --retries=3 \
-    CMD if [ -n "$STEALTH_BROWSER_MCP_AUTH_TOKEN" ]; then \
-        curl -fsS -H "Authorization: Bearer $STEALTH_BROWSER_MCP_AUTH_TOKEN" http://localhost:$PORT/mcp -o /dev/null || exit 1; \
+    CMD if [ -n "$MY_BROWSER_MCP_AUTH_TOKEN" ]; then \
+        curl -fsS -H "Authorization: Bearer $MY_BROWSER_MCP_AUTH_TOKEN" http://localhost:$PORT/mcp -o /dev/null || exit 1; \
     else \
         curl -fsS http://localhost:$PORT/mcp -o /dev/null || exit 1; \
     fi
 
-# Start HTTP transport. Set STEALTH_BROWSER_MCP_AUTH_TOKEN to enable bearer auth.
+# Start HTTP transport. Set MY_BROWSER_MCP_AUTH_TOKEN to enable bearer auth.
 CMD ["python", "src/server.py", "--transport", "http", "--host", "0.0.0.0"]

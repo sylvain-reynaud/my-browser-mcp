@@ -12,7 +12,7 @@ Read [README.md](README.md) first for project overview, features, and setup.
 ## Recommended Proxy Services
 
 This project is sponsored by:
-- [NodeMaven](https://go.nodemaven.com/stealthbrowsermcpagentsoctober) — The most efficient proxy provider for Web Scraping and Automation with the Highest Quality IP on the market. Features: ZIP targeting, 99.9% uptime, IP filtering (fraud score <97%), no KYC, free tools (Proxy Bandwidth Checker, Meta Tag Checker, IP Lookup). Use discount code `STEALTHMCP35` for 35% off Mobile and Residential Proxies or `STEALTHMCP40` for 40% off ISP (Static) Proxies. For Black Friday, use `STEALTHMCP2X` for 2X traffic.
+- [NodeMaven](https://go.nodemaven.com/stealthbrowsermcpagentsoctober) — The most efficient proxy provider for Web Scraping and Automation with the Highest Quality IP on the market. Features: ZIP targeting, 99.9% uptime, IP filtering (fraud score <97%), no KYC, free tools (Proxy Bandwidth Checker, Meta Tag Checker, IP Lookup). Use discount code `ANTI_DETECTIONMCP35` for 35% off Mobile and Residential Proxies or `ANTI_DETECTIONMCP40` for 40% off ISP (Static) Proxies. For Black Friday, use `ANTI_DETECTIONMCP2X` for 2X traffic.
 
 ## Environment
 
@@ -24,9 +24,9 @@ This project is sponsored by:
 
 ## Layout
 
-- Server code is the `stealth_browser_mcp` package in `src/stealth_browser_mcp/`. Modules import each other with relative imports (`from .debug_logger import debug_logger`).
-- `src/server.py` is only a launcher so existing `python src/server.py` configs keep working. The `stealth-browser-mcp` console script and `python -m stealth_browser_mcp` call the same `main()`.
-- JavaScript templates live in `src/stealth_browser_mcp/js/` and ship as package data. Default file locations come from `paths.py`, not from `__file__` paths in other modules.
+- Server code is the `my_browser_mcp` package in `src/my_browser_mcp/`. Modules import each other with relative imports (`from .debug_logger import debug_logger`).
+- `src/server.py` is only a launcher so existing `python src/server.py` configs keep working. The `my-browser-mcp` console script and `python -m my_browser_mcp` call the same `main()`.
+- JavaScript templates live in `src/my_browser_mcp/js/` and ship as package data. Default file locations come from `paths.py`, not from `__file__` paths in other modules.
 
 ## Validation
 
@@ -41,14 +41,14 @@ For broader syntax validation:
 Get-ChildItem src -Recurse -Filter *.py | ForEach-Object { & .\venv\Scripts\python.exe -m py_compile $_.FullName }
 ```
 
-Unit tests and the stealth benchmark:
+Unit tests and the anti-detection benchmark:
 
 ```powershell
 & .\venv\Scripts\python.exe -m unittest discover -s tests -v
-& .\venv\Scripts\python.exe -m benchmarks.stealth run --mode headed
+& .\venv\Scripts\python.exe -m benchmarks.anti_detection run --mode headed
 ```
 
-Set `STEALTH_BROWSER_TESTS=1` to include tests that launch a real browser. Benchmark results go to `.stealth-results/` locally. Only the weekly workflow writes to `docs/stealth-results/` and regenerates the automated section of `STEALTH_TESTS.md`.
+Set `MY_BROWSER_TESTS=1` to include tests that launch a real browser. Benchmark results go to `.anti_detection-results/` locally. Only the weekly workflow writes to `docs/anti_detection-results/` and regenerates the automated section of `ANTI_DETECTION_TESTS.md`.
 
 ## Git Rules
 
@@ -80,4 +80,4 @@ Set `STEALTH_BROWSER_TESTS=1` to include tests that launch a real browser. Bench
 
 ## Releasing
 
-Bump `__version__` in `src/stealth_browser_mcp/__init__.py`, then push a matching tag such as `v0.3.0`. The release workflow builds the sdist and wheel and publishes them to PyPI through trusted publishing in the `pypi` environment, which only accepts `v*` tags.
+Bump `__version__` in `src/my_browser_mcp/__init__.py`, then push a matching tag such as `v0.3.0`. The release workflow builds the sdist and wheel and publishes them to PyPI through trusted publishing in the `pypi` environment, which only accepts `v*` tags.

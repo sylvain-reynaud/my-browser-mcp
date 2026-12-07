@@ -1,8 +1,8 @@
 #!/bin/bash
-# Stealth Browser MCP Server - Linux/macOS Launcher
+# My Browser MCP Server - Linux/macOS Launcher
 # ===================================================
 
-echo "Starting Stealth Browser MCP Server..."
+echo "Starting My Browser MCP Server..."
 echo
 
 # Get the directory where the script is located

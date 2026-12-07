@@ -1,0 +1,4 @@
+interface:
+  display_name: "My Browser MCP"
+  short_description: "Reliable my browser automation."
+  default_prompt: "Use $my-browser-mcp to automate a browser safely and reliably."

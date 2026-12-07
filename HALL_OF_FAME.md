@@ -1,6 +1,6 @@
 # Hall of Fame
 
-Community contributions and notable use cases for Stealth Browser MCP.
+Community contributions and notable use cases for My Browser MCP.
 
 ---
 
@@ -29,4 +29,4 @@ See the full list on [GitHub Contributors](https://github.com/vibheksoni/stealth
 
 ## Submit Your Story
 
-Built something with Stealth Browser MCP? [Open an issue](https://github.com/vibheksoni/stealth-browser-mcp/issues) with the `showcase` label and we'll add it here.
+Built something with My Browser MCP? [Open an issue](https://github.com/vibheksoni/stealth-browser-mcp/issues) with the `showcase` label and we'll add it here.

@@ -1,8 +1,8 @@
 @echo off
-REM Stealth Browser MCP Server - Windows Launcher
+REM My Browser MCP Server - Windows Launcher
 REM ==================================================
 
-echo Starting Stealth Browser MCP Server...
+echo Starting My Browser MCP Server...
 echo.
 
 REM Check if virtual environment exists

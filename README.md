@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vibheksoni/stealth-browser-mcp/master/media/UndetectedStealthBrowser-2.png" alt="Stealth Browser MCP logo" width="200"/>
+<img src="https://raw.githubusercontent.com/vibheksoni/my-browser-mcp/master/media/MyBrowser-2.png" alt="My Browser MCP logo" width="200"/>
 
-# Stealth Browser MCP
+# My Browser MCP
 
-**Stealth browser automation for MCP-compatible AI agents.**
+**my browser automation for MCP-compatible AI agents.**
 
 Navigate Cloudflare challenges, anti-bot checks, and login walls with real Chrome-family browser instances powered by [nodriver](https://github.com/ultrafunkamsterdam/nodriver), Chrome DevTools Protocol, and [FastMCP](https://github.com/jlowin/fastmcp).
 
 [![MCP](https://img.shields.io/badge/MCP-Compatible-blue?style=flat-square)](https://modelcontextprotocol.io)
 [![PyPI](https://img.shields.io/pypi/v/browserstealthmcp?style=flat-square)](https://pypi.org/project/browserstealthmcp/)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square)](https://github.com/vibheksoni/stealth-browser-mcp/blob/master/pyproject.toml)
-[![Stars](https://img.shields.io/github/stars/vibheksoni/stealth-browser-mcp?style=flat-square)](https://github.com/vibheksoni/stealth-browser-mcp/stargazers)
+[![Stars](https://img.shields.io/github/stars/vibheksoni/my-browser-mcp?style=flat-square)](https://github.com/vibheksoni/stealth-browser-mcp/stargazers)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](https://github.com/vibheksoni/stealth-browser-mcp/blob/master/LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](https://github.com/vibheksoni/stealth-browser-mcp/blob/master/CONTRIBUTING.md)
 
@@ -21,7 +21,7 @@ Navigate Cloudflare challenges, anti-bot checks, and login walls with real Chrom
 
 ## Sponsors
 
-<a href="https://go.nodemaven.com/stealthbrowsermcpreadmeoct"><img src="https://raw.githubusercontent.com/vibheksoni/stealth-browser-mcp/master/media/nodemaven-sponsor.png" alt="NodeMaven" width="100%"></a>
+<a href="https://go.nodemaven.com/stealthbrowsermcpreadmeoct"><img src="https://raw.githubusercontent.com/vibheksoni/my-browser-mcp/master/media/nodemaven-sponsor.png" alt="NodeMaven" width="100%"></a>
 
 [NodeMaven](https://go.nodemaven.com/stealthbrowsermcpreadmeoct) — The most efficient proxy provider for Web Scraping and Automation with the Highest Quality IP on the market.
 
@@ -33,11 +33,11 @@ Navigate Cloudflare challenges, anti-bot checks, and login walls with real Chrom
 - No KYC required
 - Unique free tools: Proxy Bandwidth Checker, Meta Tag Checker, IP Lookup and others!
 
-**Special codes for Stealth-browser-mcp users**
+**Special codes for Anti-detection-browser-mcp users**
 
-- `STEALTHMCP35` — 35% off to Mobile and Residential Proxies
-- `STEALTHMCP40` — 40% off to ISP (Static) Proxies
-- `STEALTHMCP2X`: 2X traffic for Black Friday
+- `ANTI_DETECTIONMCP35` — 35% off to Mobile and Residential Proxies
+- `ANTI_DETECTIONMCP40` — 40% off to ISP (Static) Proxies
+- `ANTI_DETECTIONMCP2X`: 2X traffic for Black Friday
 
 [Get started with NodeMaven](https://go.nodemaven.com/stealthbrowsermcpreadmeoct)
 
@@ -56,7 +56,7 @@ Navigate Cloudflare challenges, anti-bot checks, and login walls with real Chrom
 - [Modular Architecture](#modular-architecture)
 - [Server Configuration](#server-configuration)
 - [Toolbox](#toolbox)
-- [Stealth vs Playwright MCP](#stealth-vs-playwright-mcp)
+- [Anti-detection vs Playwright MCP](#anti-detection-vs-playwright-mcp)
 - [Troubleshooting](#troubleshooting)
 - [Examples](#examples)
 - [Showcase](#showcase)
@@ -70,14 +70,14 @@ Navigate Cloudflare challenges, anti-bot checks, and login walls with real Chrom
 ## Demo
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/vibheksoni/stealth-browser-mcp/master/media/showcase-demo-full.gif" alt="Stealth Browser MCP demo" width="800" style="border-radius: 8px;">
+<img src="https://raw.githubusercontent.com/vibheksoni/my-browser-mcp/master/media/showcase-demo-full.gif" alt="My Browser MCP demo" width="800" style="border-radius: 8px;">
 <br><br>
-<a href="https://raw.githubusercontent.com/vibheksoni/stealth-browser-mcp/master/media/Showcase%20Stealth%20Browser%20Mcp.mp4" download>
+<a href="https://raw.githubusercontent.com/vibheksoni/my-browser-mcp/master/media/Showcase%20My%20Browser%20Mcp.mp4" download>
   <img src="https://img.shields.io/badge/Watch%20HD%20Video-red?style=for-the-badge&logo=video&logoColor=white" alt="Watch HD Video">
 </a>
 </div>
 
-*Stealth Browser MCP passing a Cloudflare challenge, cloning UI elements, and inspecting network traffic through AI chat commands.*
+*My Browser MCP passing a Cloudflare challenge, cloning UI elements, and inspecting network traffic through AI chat commands.*
 
 ---
 
@@ -106,18 +106,18 @@ Requires Python 3.10+ and Chrome, Chromium, or Microsoft Edge.
 **With pipx (recommended):**
 
 ```bash
-pipx install browserstealthmcp
+pipx install mybrowsermcp
 ```
 
-This puts a `stealth-browser-mcp` command on your `PATH`. Upgrade with `pipx upgrade browserstealthmcp`. `uvx browserstealthmcp` runs it without installing. To run the latest commit instead of a release, use `pipx install git+https://github.com/vibheksoni/stealth-browser-mcp.git`.
+This puts a `my-browser-mcp` command on your `PATH`. Upgrade with `pipx upgrade mybrowsermcp`. `uvx mybrowsermcp` runs it without installing. To run the latest commit instead of a release, use `pipx install git+https://github.com/vibheksoni/stealth-browser-mcp.git`.
 
-The PyPI package is named `browserstealthmcp` because `stealth-browser-mcp` on PyPI belongs to a different, unrelated project. `pipx install stealth-browser-mcp` installs that project, not this one.
+The PyPI package is named `mybrowsermcp` because `my-browser-mcp` on PyPI belongs to a different, unrelated project. `pipx install my-browser-mcp` installs that project, not this one.
 
 **From a clone (for development):**
 
 ```bash
 git clone https://github.com/vibheksoni/stealth-browser-mcp.git
-cd stealth-browser-mcp
+cd my-browser-mcp
 python -m venv venv
 
 # Windows
@@ -134,7 +134,7 @@ pip install -r requirements.txt
 **Installed with pipx:**
 
 ```bash
-claude mcp add stealth-browser-mcp -- stealth-browser-mcp
+claude mcp add my-browser-mcp -- my-browser-mcp
 ```
 
 Or in any client's JSON config:
@@ -142,8 +142,8 @@ Or in any client's JSON config:
 ```json
 {
   "mcpServers": {
-    "stealth-browser-mcp": {
-      "command": "stealth-browser-mcp",
+    "my-browser-mcp": {
+      "command": "my-browser-mcp",
       "args": [],
       "env": {}
     }
@@ -151,23 +151,23 @@ Or in any client's JSON config:
 }
 ```
 
-If your client cannot find the command, use the full path printed by `pipx list`. With uv you can skip the install and use `"command": "uvx", "args": ["browserstealthmcp"]`.
+If your client cannot find the command, use the full path printed by `pipx list`. With uv you can skip the install and use `"command": "uvx", "args": ["mybrowsermcp"]`.
 
 **From a clone with Claude Code CLI:**
 
 Windows:
 
 ```powershell
-claude mcp add-json stealth-browser-mcp "{\"type\":\"stdio\",\"command\":\"C:\\path\\to\\stealth-browser-mcp\\venv\\Scripts\\python.exe\",\"args\":[\"C:\\path\\to\\stealth-browser-mcp\\src\\server.py\"]}"
+claude mcp add-json my-browser-mcp "{\"type\":\"stdio\",\"command\":\"C:\\path\\to\\my-browser-mcp\\venv\\Scripts\\python.exe\",\"args\":[\"C:\\path\\to\\my-browser-mcp\\src\\server.py\"]}"
 ```
 
 macOS / Linux:
 
 ```bash
-claude mcp add-json stealth-browser-mcp '{
+claude mcp add-json my-browser-mcp '{
   "type": "stdio",
-  "command": "/path/to/stealth-browser-mcp/venv/bin/python",
-  "args": ["/path/to/stealth-browser-mcp/src/server.py"]
+  "command": "/path/to/my-browser-mcp/venv/bin/python",
+  "args": ["/path/to/my-browser-mcp/src/server.py"]
 }'
 ```
 
@@ -181,9 +181,9 @@ Windows (`%APPDATA%\Claude\claude_desktop_config.json`):
 ```json
 {
   "mcpServers": {
-    "stealth-browser-mcp": {
-      "command": "C:\\path\\to\\stealth-browser-mcp\\venv\\Scripts\\python.exe",
-      "args": ["C:\\path\\to\\stealth-browser-mcp\\src\\server.py"],
+    "my-browser-mcp": {
+      "command": "C:\\path\\to\\my-browser-mcp\\venv\\Scripts\\python.exe",
+      "args": ["C:\\path\\to\\my-browser-mcp\\src\\server.py"],
       "env": {}
     }
   }
@@ -195,9 +195,9 @@ macOS / Linux (`~/Library/Application Support/Claude/claude_desktop_config.json`
 ```json
 {
   "mcpServers": {
-    "stealth-browser-mcp": {
-      "command": "/path/to/stealth-browser-mcp/venv/bin/python",
-      "args": ["/path/to/stealth-browser-mcp/src/server.py"],
+    "my-browser-mcp": {
+      "command": "/path/to/my-browser-mcp/venv/bin/python",
+      "args": ["/path/to/my-browser-mcp/src/server.py"],
       "env": {}
     }
   }
@@ -224,15 +224,15 @@ fastmcp install cursor src/server.py --with-requirements requirements.txt
 
 Restart your MCP client and ask your agent:
 
-> Use stealth-browser to navigate to https://example.com and take a screenshot.
+> Use anti-detection-browser to navigate to https://example.com and take a screenshot.
 
 ---
 
 ## Agent Skill
 
-This repo includes an agent skill at `skills/stealth-browser-mcp` for clients that support Codex-style skills. It teaches agents the recommended tool order, state checks, pre-document CDP script usage, network debugging flow, and browser cleanup rules.
+This repo includes an agent skill at `skills/my-browser-mcp` for clients that support Codex-style skills. It teaches agents the recommended tool order, state checks, pre-document CDP script usage, network debugging flow, and browser cleanup rules.
 
-Use the skill when an LLM struggles to choose the right MCP tool or forgets to verify browser state after actions. If your client does not load repo-local skills automatically, add or symlink `skills/stealth-browser-mcp` into your client skills directory.
+Use the skill when an LLM struggles to choose the right MCP tool or forgets to verify browser state after actions. If your client does not load repo-local skills automatically, add or symlink `skills/my-browser-mcp` into your client skills directory.
 
 ---
 
@@ -240,7 +240,7 @@ Use the skill when an LLM struggles to choose the right MCP tool or forgets to v
 
 This server exposes powerful local browser-control primitives: CDP execution, page JavaScript execution, cookie/storage access, network interception, dynamic hooks, header mutation, navigation, and file uploads from allowlisted local paths.
 
-Treat the MCP client or agent as the security principal. The recommended deployment is local `stdio` transport with a trusted desktop MCP client. If you use HTTP transport, set `STEALTH_BROWSER_MCP_AUTH_TOKEN` and do not expose unauthenticated HTTP outside trusted local or private networks.
+Treat the MCP client or agent as the security principal. The recommended deployment is local `stdio` transport with a trusted desktop MCP client. If you use HTTP transport, set `MY_BROWSER_MCP_AUTH_TOKEN` and do not expose unauthenticated HTTP outside trusted local or private networks.
 
 ---
 
@@ -256,16 +256,16 @@ Choose exactly what functionality you need. Run the full 101-tool suite or strip
 | **Xpool safe** (`--xpool-safe`) | 84 | Disable CDP function tools that trigger `Runtime.enable` |
 
 ```bash
-stealth-browser-mcp --minimal
-stealth-browser-mcp --disable-cdp-functions --disable-dynamic-hooks
-stealth-browser-mcp --list-sections
-stealth-browser-mcp --debug
-stealth-browser-mcp --transport http --host 127.0.0.1 --port 8000
+my-browser-mcp --minimal
+my-browser-mcp --disable-cdp-functions --disable-dynamic-hooks
+my-browser-mcp --list-sections
+my-browser-mcp --debug
+my-browser-mcp --transport http --host 127.0.0.1 --port 8000
 ```
 
 From a clone, `python src/server.py` takes the same flags.
 
-Use `--debug` or set `STEALTH_BROWSER_DEBUG=1` to enable verbose server diagnostics on `stderr`. Normal MCP `stdio` runs stay quiet by default to avoid corrupting JSON-RPC transport output.
+Use `--debug` or set `MY_BROWSER_DEBUG=1` to enable verbose server diagnostics on `stderr`. Normal MCP `stdio` runs stay quiet by default to avoid corrupting JSON-RPC transport output.
 
 **Available sections:**
 
@@ -291,24 +291,24 @@ These are environment variables for the MCP server process. Set them in your she
 
 | Variable | Default | Meaning |
 |----------|---------|---------|
-| `STEALTH_BROWSER_MCP_AUTH_TOKEN` | unset | Optional bearer token for HTTP transport. When set, HTTP clients must send `Authorization: Bearer <token>`. |
-| `MCP_AUTH_TOKEN` | unset | Backward-compatible alias for `STEALTH_BROWSER_MCP_AUTH_TOKEN`. |
+| `MY_BROWSER_MCP_AUTH_TOKEN` | unset | Optional bearer token for HTTP transport. When set, HTTP clients must send `Authorization: Bearer <token>`. |
+| `MCP_AUTH_TOKEN` | unset | Backward-compatible alias for `MY_BROWSER_MCP_AUTH_TOKEN`. |
 | `BROWSER_IDLE_TIMEOUT` | `600` | Global idle timeout in seconds before an unused browser instance is auto-closed. Set `0` to disable idle reaping globally. |
 | `BROWSER_IDLE_REAPER_INTERVAL` | `60` | Background reaper check interval in seconds. |
 | `BROWSER_TAB_RECYCLE_NAVIGATIONS` | `0` | Replace the main tab with a fresh one after this many navigations. `0` keeps the same tab, which preserves history and session storage. |
 | `BROWSER_ORPHAN_PROFILE_MAX_AGE` | `21600` | Startup cleanup threshold in seconds for stale `uc_*` temp profiles. Set `0` to disable this startup sweep. |
-| `STEALTH_BROWSER_EXECUTABLE` | auto-detect | Path to the Chrome, Chromium, or Edge executable to launch instead of the auto-detected one. |
+| `MY_BROWSER_EXECUTABLE` | auto-detect | Path to the Chrome, Chromium, or Edge executable to launch instead of the auto-detected one. |
 | `BROWSER_FILE_UPLOAD_ALLOWED_DIRS` | repo root or data dir | Directories that `file_upload()` may read from. Separate multiple roots with `;` on Windows or `:` on macOS/Linux. Defaults to the repo root for a clone and to the `uploads` folder in the data directory for an installed package. |
-| `STEALTH_BROWSER_MCP_DATA_DIR` | repo root or user data dir | Where element clones and large responses are written. Defaults to the repo root for a clone, and for an installed package to `%LOCALAPPDATA%\stealth-browser-mcp` on Windows, `~/Library/Application Support/stealth-browser-mcp` on macOS, or `$XDG_DATA_HOME/stealth-browser-mcp` (`~/.local/share/stealth-browser-mcp`) on Linux. |
-| `STEALTH_BROWSER_DEBUG` | `0` | Enable verbose debug logging to `stderr` when set to `1`. |
-| `DEBUG` | `0` | Legacy alias for `STEALTH_BROWSER_DEBUG`. |
+| `MY_BROWSER_MCP_DATA_DIR` | repo root or user data dir | Where element clones and large responses are written. Defaults to the repo root for a clone, and for an installed package to `%LOCALAPPDATA%\my-browser-mcp` on Windows, `~/Library/Application Support/my-browser-mcp` on macOS, or `$XDG_DATA_HOME/my-browser-mcp` (`~/.local/share/my-browser-mcp`) on Linux. |
+| `MY_BROWSER_DEBUG` | `0` | Enable verbose debug logging to `stderr` when set to `1`. |
+| `DEBUG` | `0` | Legacy alias for `MY_BROWSER_DEBUG`. |
 | `XPOOL_SAFE_MODE` | `0` | Disable the `cdp-functions` section at startup. |
 | `PORT` | `8000` | Default HTTP port when `--port` is not provided. |
 
 **PowerShell example:**
 
 ```powershell
-$env:STEALTH_BROWSER_MCP_AUTH_TOKEN='replace-with-a-long-random-token'
+$env:MY_BROWSER_MCP_AUTH_TOKEN='replace-with-a-long-random-token'
 $env:BROWSER_IDLE_TIMEOUT='900'
 $env:BROWSER_IDLE_REAPER_INTERVAL='30'
 $env:BROWSER_ORPHAN_PROFILE_MAX_AGE='43200'
@@ -321,11 +321,11 @@ python src/server.py
 ```json
 {
   "mcpServers": {
-    "stealth-browser-mcp": {
-      "command": "C:\\path\\to\\stealth-browser-mcp\\venv\\Scripts\\python.exe",
-      "args": ["C:\\path\\to\\stealth-browser-mcp\\src\\server.py"],
+    "my-browser-mcp": {
+      "command": "C:\\path\\to\\my-browser-mcp\\venv\\Scripts\\python.exe",
+      "args": ["C:\\path\\to\\my-browser-mcp\\src\\server.py"],
       "env": {
-        "STEALTH_BROWSER_MCP_AUTH_TOKEN": "replace-with-a-long-random-token",
+        "MY_BROWSER_MCP_AUTH_TOKEN": "replace-with-a-long-random-token",
         "BROWSER_IDLE_TIMEOUT": "900",
         "BROWSER_FILE_UPLOAD_ALLOWED_DIRS": "C:\\Users\\me\\uploads;C:\\Users\\me\\Documents"
       }
@@ -360,7 +360,7 @@ client = Client(
 
 | Tool | Description |
 |------|-------------|
-| `spawn_browser()` | Create a stealth browser instance |
+| `spawn_browser()` | Create a my browser instance |
 | `list_instances()` | List active browser sessions |
 | `close_instance()` | Clean shutdown of a browser |
 | `get_instance_state()` | Full browser state information |
@@ -548,11 +548,11 @@ client = Client(
 
 ---
 
-## Stealth vs Playwright MCP
+## Anti-detection vs Playwright MCP
 
-Detection results are point-in-time and depend on site policy, region, browser version, IP reputation, and detector version. See [STEALTH_TESTS.md](https://github.com/vibheksoni/stealth-browser-mcp/blob/master/STEALTH_TESTS.md) for weekly automated results from the benchmark in `benchmarks/stealth/`, which runs on Linux, Windows, and macOS in GitHub Actions, plus the earlier manual snapshot.
+Detection results are point-in-time and depend on site policy, region, browser version, IP reputation, and detector version. See [ANTI_DETECTION_TESTS.md](https://github.com/vibheksoni/stealth-browser-mcp/blob/master/ANTI_DETECTION_TESTS.md) for weekly automated results from the benchmark in `benchmarks/anti_detection/`, which runs on Linux, Windows, and macOS in GitHub Actions, plus the earlier manual snapshot.
 
-| Feature | Stealth Browser MCP | Playwright MCP |
+| Feature | My Browser MCP | Playwright MCP |
 |---------|---------------------|----------------|
 | Cloudflare / Queue-It style checks | Passes common JS challenges in testing | Commonly blocked |
 | Hardened sites | Uses real Chrome-family browser instances through nodriver | Frequently flagged as automation |
@@ -575,7 +575,7 @@ Install Chrome, Chromium, or Microsoft Edge. The server auto-detects the first a
 Debug output must not print to stdout during MCP `stdio` transport. Pull the latest `master` branch and keep debug logging disabled unless diagnosing a problem.
 
 **Need verbose diagnostics without noisy normal runs**
-Use `python src/server.py --debug` or set `STEALTH_BROWSER_DEBUG=1`. Debug logs are emitted to `stderr`; normal MCP `stdio` runs stay quiet by default.
+Use `python src/server.py --debug` or set `MY_BROWSER_DEBUG=1`. Debug logs are emitted to `stderr`; normal MCP `stdio` runs stay quiet by default.
 
 **Browser crashes on Linux, Docker, or CI**
 Run with `--sandbox=false` only if your environment requires it, or ensure the environment supports Chromium sandboxing. The server auto-detects root/container environments and adjusts launch arguments.
@@ -617,10 +617,10 @@ All driven from a single AI agent conversation.
 ## Showcase
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/vibheksoni/stealth-browser-mcp/master/media/AugmentHeroClone.PNG" alt="Augment Code Hero Recreation" width="700" style="border-radius: 8px;">
+<img src="https://raw.githubusercontent.com/vibheksoni/my-browser-mcp/master/media/AugmentHeroClone.PNG" alt="Augment Code Hero Recreation" width="700" style="border-radius: 8px;">
 </div>
 
-**Augment Code hero clone** - A user asked Claude to clone the hero section from [augmentcode.com](https://www.augmentcode.com/). The agent spawned a stealth browser, navigated to the site, extracted the complete element via CDP (styles, structure, assets), and generated a pixel-accurate HTML recreation with responsive design and animations. The entire process took under two minutes of conversation.
+**Augment Code hero clone** - A user asked Claude to clone the hero section from [augmentcode.com](https://www.augmentcode.com/). The agent spawned a my browser, navigated to the site, extracted the complete element via CDP (styles, structure, assets), and generated a pixel-accurate HTML recreation with responsive design and animations. The entire process took under two minutes of conversation.
 
 [View the recreation](https://github.com/vibheksoni/stealth-browser-mcp/blob/master/demo/augment-hero-recreation.html) | [Full walkthrough](https://github.com/vibheksoni/stealth-browser-mcp/blob/master/demo/augment-hero-clone.md)
 

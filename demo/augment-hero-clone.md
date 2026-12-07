@@ -131,7 +131,7 @@ The demo generated a complete, production-ready HTML file with:
 
 ## 🚀 **Key Capabilities Demonstrated**
 
-### **Stealth Browser MCP Superpowers:**
+### **My Browser MCP Superpowers:**
 1. **🕵️ Undetectable Automation** - Bypassed any bot detection
 2. **🎯 CDP-Level Accuracy** - Extracted every CSS property perfectly
 3. **🎨 Professional Enhancement** - Improved upon the original design
@@ -166,7 +166,7 @@ The demo generated a complete, production-ready HTML file with:
 
 ## 💡 **Try It Yourself**
 
-### **Step 1**: Setup Stealth Browser MCP
+### **Step 1**: Setup My Browser MCP
 ```bash
 git clone https://github.com/vibheksoni/stealth-browser-mcp.git
 # Follow installation instructions in main README
@@ -188,7 +188,7 @@ Perfect HTML/CSS recreation ready for production use!
 
 ## 🎯 **Impact & Recognition**
 
-This demo showcases why Stealth Browser MCP is becoming the go-to tool for:
+This demo showcases why My Browser MCP is becoming the go-to tool for:
 - **UI/UX professionals** cloning interfaces
 - **Developers** reverse-engineering sites  
 - **Businesses** analyzing competitors

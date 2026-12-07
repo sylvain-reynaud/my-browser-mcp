@@ -1,5 +1,5 @@
 name: 🏆 Success Story / Showcase
-description: Share how Stealth Browser MCP solved your automation challenges
+description: Share how My Browser MCP solved your automation challenges
 title: "[SHOWCASE] "
 labels: ["showcase", "community"]
 body:
@@ -8,7 +8,7 @@ body:
       value: |
         ## 🚀 Share Your Success Story!
         
-        Help the community by sharing how Stealth Browser MCP helped you automate the "impossible".
+        Help the community by sharing how My Browser MCP helped you automate the "impossible".
         Great showcases get featured in our README and social media!
 
   - type: input
@@ -31,7 +31,7 @@ body:
   - type: textarea
     id: solution
     attributes:
-      label: How did Stealth Browser MCP solve it?
+      label: How did My Browser MCP solve it?
       description: Which tools/functions were key to your success?
       placeholder: "e.g., Used extract_element_styles + CDP extraction to clone login form perfectly..."
     validations:
