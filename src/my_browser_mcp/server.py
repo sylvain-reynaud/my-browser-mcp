@@ -235,7 +235,7 @@ async def spawn_browser(
     Spawn a new browser instance.
 
     Args:
-        headless (bool): Run in headless mode.
+        headless (bool): Run in headless mode. The server may be set to always or never run headless; the returned `headless` value is the mode in use.
         user_agent (Optional[str]): Custom user agent string.
         viewport_width (int): Viewport width in pixels.
         viewport_height (int): Viewport height in pixels.
@@ -252,7 +252,9 @@ async def spawn_browser(
         Dict[str, Any]: Instance information including instance_id.
     """
     try:
-        from .platform_utils import sandbox_must_be_disabled
+        from .platform_utils import HEADLESS_ENV, resolve_headless, sandbox_must_be_disabled
+
+        headless = resolve_headless(headless, os.getenv(HEADLESS_ENV))
 
         if sandbox is None:
             sandbox = not sandbox_must_be_disabled()

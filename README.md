@@ -298,6 +298,7 @@ These are environment variables for the MCP server process. Set them in your she
 | `BROWSER_TAB_RECYCLE_NAVIGATIONS` | `0` | Replace the main tab with a fresh one after this many navigations. `0` keeps the same tab, which preserves history and session storage. |
 | `BROWSER_ORPHAN_PROFILE_MAX_AGE` | `21600` | Startup cleanup threshold in seconds for stale `uc_*` temp profiles. Set `0` to disable this startup sweep. |
 | `MY_BROWSER_EXECUTABLE` | auto-detect | Path to the Chrome, Chromium, or Edge executable to launch instead of the auto-detected one. |
+| `MY_BROWSER_HEADLESS` | unset | Set `never` to launch every browser with a visible window, or `always` to launch every browser headless, whatever `spawn_browser(headless=...)` asks for. Unset leaves the choice to the caller. |
 | `BROWSER_FILE_UPLOAD_ALLOWED_DIRS` | repo root or data dir | Directories that `file_upload()` may read from. Separate multiple roots with `;` on Windows or `:` on macOS/Linux. Defaults to the repo root for a clone and to the `uploads` folder in the data directory for an installed package. |
 | `MY_BROWSER_MCP_DATA_DIR` | repo root or user data dir | Where element clones and large responses are written. Defaults to the repo root for a clone, and for an installed package to `%LOCALAPPDATA%\my-browser-mcp` on Windows, `~/Library/Application Support/my-browser-mcp` on macOS, or `$XDG_DATA_HOME/my-browser-mcp` (`~/.local/share/my-browser-mcp`) on Linux. |
 | `MY_BROWSER_DEBUG` | `0` | Enable verbose debug logging to `stderr` when set to `1`. |

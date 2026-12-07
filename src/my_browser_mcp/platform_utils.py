@@ -8,6 +8,9 @@ import sys
 from typing import List, Optional
 
 BROWSER_EXECUTABLE_ENV = "MY_BROWSER_EXECUTABLE"
+HEADLESS_ENV = "MY_BROWSER_HEADLESS"
+HEADLESS_ALWAYS_VALUES = frozenset({"always", "1", "true", "yes", "on"})
+HEADLESS_NEVER_VALUES = frozenset({"never", "0", "false", "no", "off"})
 DISABLE_FEATURES_PREFIX = "--disable-features="
 NODRIVER_DISABLED_FEATURES = ("IsolateOrigins", "site-per-process")
 MACOS_DISABLED_FEATURES = ("MacAppCodeSignClone",)
@@ -195,6 +198,25 @@ def get_platform_info() -> dict:
             'USERNAME': os.environ.get('USERNAME'),
         }
     }
+
+
+def resolve_headless(requested: bool, policy: Optional[str]) -> bool:
+    """
+    Decide whether a browser launches headless.
+
+    Args:
+        requested (bool): Headless mode asked for by the caller.
+        policy (Optional[str]): Value of the server headless setting, if any.
+
+    Returns:
+        bool: The setting's choice when it names one, otherwise the caller's.
+    """
+    normalized = (policy or "").strip().lower()
+    if normalized in HEADLESS_NEVER_VALUES:
+        return False
+    if normalized in HEADLESS_ALWAYS_VALUES:
+        return True
+    return requested
 
 
 def check_browser_executable() -> Optional[str]:
