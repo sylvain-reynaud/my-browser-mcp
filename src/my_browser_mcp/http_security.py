@@ -10,7 +10,7 @@ from fastmcp.server.auth import TokenVerifier
 from fastmcp.server.auth.auth import AccessToken
 
 HTTP_AUTH_TOKEN_ENV = "MY_BROWSER_MCP_AUTH_TOKEN"
-LEGACY_HTTP_AUTH_TOKEN_ENV = "MCP_AUTH_TOKEN"
+LEGACY_HTTP_AUTH_TOKEN_ENVS = ("STEALTH_BROWSER_MCP_AUTH_TOKEN", "MCP_AUTH_TOKEN")
 HTTP_CONTROL_SCOPE = "browser:control"
 
 
@@ -53,7 +53,7 @@ def get_http_auth_token() -> Optional[str]:
     Returns:
         Optional[str]: Configured token, or None when no token is set.
     """
-    for env_name in (HTTP_AUTH_TOKEN_ENV, LEGACY_HTTP_AUTH_TOKEN_ENV):
+    for env_name in (HTTP_AUTH_TOKEN_ENV, *LEGACY_HTTP_AUTH_TOKEN_ENVS):
         token = os.getenv(env_name, "").strip()
         if token:
             return token

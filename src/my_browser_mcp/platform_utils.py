@@ -8,6 +8,7 @@ import sys
 from typing import List, Optional
 
 BROWSER_EXECUTABLE_ENV = "MY_BROWSER_EXECUTABLE"
+LEGACY_BROWSER_EXECUTABLE_ENV = "STEALTH_BROWSER_EXECUTABLE"
 HEADLESS_ENV = "MY_BROWSER_HEADLESS"
 HEADLESS_ALWAYS_VALUES = frozenset({"always", "1", "true", "yes", "on"})
 HEADLESS_NEVER_VALUES = frozenset({"never", "0", "false", "no", "off"})
@@ -228,7 +229,9 @@ def check_browser_executable() -> Optional[str]:
     Returns:
         Optional[str]: Path to browser executable or None if not found
     """
-    override = os.environ.get(BROWSER_EXECUTABLE_ENV, "").strip()
+    override = (
+        os.environ.get(BROWSER_EXECUTABLE_ENV) or os.environ.get(LEGACY_BROWSER_EXECUTABLE_ENV) or ""
+    ).strip()
     if override:
         if os.path.isfile(override) and os.access(override, os.X_OK):
             return override

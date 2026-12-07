@@ -189,5 +189,5 @@ def render_issue(regressions: List[Regression], date: str, run_url: Optional[str
             for key, change in item.changed_details.items():
                 lines.append(f"| {key} | {format_value(change['before'])} | {format_value(change['after'])} |")
         lines.append("")
-    lines.append("Results are in `docs/anti_detection-results/` and the summary is in `ANTI_DETECTION_TESTS.md`.")
+    lines.append("Results are in `docs/anti-detection-results/` and the summary is in `ANTI_DETECTION_TESTS.md`.")
     return "\n".join(lines) + "\n"
