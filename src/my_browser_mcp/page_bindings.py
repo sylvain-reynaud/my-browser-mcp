@@ -26,7 +26,7 @@ BINDING_NAME = re.compile(r"^[A-Za-z_$][A-Za-z0-9_$]{0,63}$")
 MAX_PAYLOAD_BYTES = 64 * 1024
 MAX_QUEUED_CALLS = 500
 MAX_WAIT_SECONDS = 60.0
-SETTLE_SYMBOL = "anti-detection-browser-binding"
+SETTLE_SYMBOL = "my-browser-binding"
 
 WRAPPER_TEMPLATE = """(() => {
   const name = NAME;

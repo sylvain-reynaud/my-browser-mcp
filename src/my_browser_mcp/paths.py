@@ -6,6 +6,7 @@ from pathlib import Path
 from typing import Optional
 
 APP_NAME = "my-browser-mcp"
+LEGACY_APP_NAME = "stealth-browser-mcp"
 DATA_DIR_ENV = "MY_BROWSER_MCP_DATA_DIR"
 LEGACY_DATA_DIR_ENV = "STEALTH_BROWSER_MCP_DATA_DIR"
 PACKAGE_DIR = Path(__file__).resolve().parent
@@ -31,6 +32,8 @@ def user_data_dir() -> Path:
     Returns:
         Path: LOCALAPPDATA on Windows, Application Support on macOS, and
         XDG_DATA_HOME or ~/.local/share elsewhere, joined with the app name.
+        The directory of the former app name is kept while it is the only
+        one that exists.
     """
     if sys.platform == "win32":
         base = Path(os.environ.get("LOCALAPPDATA") or Path.home() / "AppData" / "Local")
@@ -38,7 +41,11 @@ def user_data_dir() -> Path:
         base = Path.home() / "Library" / "Application Support"
     else:
         base = Path(os.environ.get("XDG_DATA_HOME") or Path.home() / ".local" / "share")
-    return base / APP_NAME
+    current = base / APP_NAME
+    legacy = base / LEGACY_APP_NAME
+    if not current.exists() and legacy.is_dir():
+        return legacy
+    return current
 
 
 def data_dir() -> Path:

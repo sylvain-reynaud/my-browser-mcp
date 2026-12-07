@@ -57,6 +57,7 @@ class ProcessCleanup:
         """
         self._lock = threading.RLock()
         self.pid_file = Path(os.path.expanduser("~/.my_browser_pids.json"))
+        self._adopt_legacy_pid_file(Path(os.path.expanduser("~/.stealth_browser_pids.json")))
         self.tracked_pids: Set[int] = set()
         self.browser_processes: Dict[str, Dict[str, Any]] = {}
         self.orphan_profile_max_age_seconds = self._parse_nonnegative_int_env(
@@ -261,6 +262,26 @@ class ProcessCleanup:
         )
         self._cleanup_all_tracked()
         sys.exit(0)
+
+    def _adopt_legacy_pid_file(self, legacy_file: Path):
+        """
+        Move the PID file of the former app name into place when it is the only one.
+
+        Args:
+            legacy_file (Path): PID file path used before the rename.
+
+        Returns:
+            None
+        """
+        try:
+            if legacy_file.exists() and not self.pid_file.exists():
+                os.replace(legacy_file, self.pid_file)
+        except Exception as error:
+            debug_logger.log_warning(
+                "process_cleanup",
+                "adopt_legacy_pid_file",
+                f"Failed to adopt legacy PID file: {error}",
+            )
 
     def _load_tracked_pids(self) -> Dict[str, Dict[str, Any]]:
         """

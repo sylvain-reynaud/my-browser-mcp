@@ -612,7 +612,7 @@
       "category": "Deep fingerprinting",
       "url": "https://abrahamjuliot.github.io/creepjs/",
       "status": "PASS",
-      "summary": "0% headless, 0% anti-detection, 25% like headless",
+      "summary": "0% headless, 0% stealth, 25% like headless",
       "checks": [
         {
           "name": "headless score below 50%",
@@ -627,7 +627,7 @@
           "value": 0
         },
         {
-          "name": "anti-detection score is 0%",
+          "name": "stealth score is 0%",
           "passed": true,
           "critical": true,
           "value": 0
@@ -636,7 +636,7 @@
       "details": {
         "like_headless_percent": 25,
         "headless_percent": 0,
-        "anti_detection_percent": 0
+        "stealth_percent": 0
       },
       "duration_seconds": 9.3,
       "error": null

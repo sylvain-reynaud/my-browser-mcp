@@ -9,9 +9,9 @@
 Navigate Cloudflare challenges, anti-bot checks, and login walls with real Chrome-family browser instances powered by [nodriver](https://github.com/ultrafunkamsterdam/nodriver), Chrome DevTools Protocol, and [FastMCP](https://github.com/jlowin/fastmcp).
 
 [![MCP](https://img.shields.io/badge/MCP-Compatible-blue?style=flat-square)](https://modelcontextprotocol.io)
-[![PyPI](https://img.shields.io/pypi/v/browserstealthmcp?style=flat-square)](https://pypi.org/project/browserstealthmcp/)
+[![PyPI](https://img.shields.io/pypi/v/mybrowsermcp?style=flat-square)](https://pypi.org/project/mybrowsermcp/)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square)](https://github.com/vibheksoni/stealth-browser-mcp/blob/master/pyproject.toml)
-[![Stars](https://img.shields.io/github/stars/vibheksoni/my-browser-mcp?style=flat-square)](https://github.com/vibheksoni/stealth-browser-mcp/stargazers)
+[![Stars](https://img.shields.io/github/stars/vibheksoni/stealth-browser-mcp?style=flat-square)](https://github.com/vibheksoni/stealth-browser-mcp/stargazers)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](https://github.com/vibheksoni/stealth-browser-mcp/blob/master/LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](https://github.com/vibheksoni/stealth-browser-mcp/blob/master/CONTRIBUTING.md)
 
@@ -111,12 +111,10 @@ pipx install mybrowsermcp
 
 This puts a `my-browser-mcp` command on your `PATH`. Upgrade with `pipx upgrade mybrowsermcp`. `uvx mybrowsermcp` runs it without installing. To run the latest commit instead of a release, use `pipx install git+https://github.com/vibheksoni/stealth-browser-mcp.git`.
 
-The PyPI package is named `mybrowsermcp` because `my-browser-mcp` on PyPI belongs to a different, unrelated project. `pipx install my-browser-mcp` installs that project, not this one.
-
 **From a clone (for development):**
 
 ```bash
-git clone https://github.com/vibheksoni/stealth-browser-mcp.git
+git clone https://github.com/vibheksoni/stealth-browser-mcp.git my-browser-mcp
 cd my-browser-mcp
 python -m venv venv
 
