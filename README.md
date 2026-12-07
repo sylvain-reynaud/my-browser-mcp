@@ -111,7 +111,7 @@ Requires Python 3.10+ and Chrome, Chromium, or Microsoft Edge.
 pipx install my-browser-mcp
 ```
 
-This puts a `my-browser-mcp` command on your `PATH`. Upgrade with `pipx upgrade my-browser-mcp`. `uvx my-browser-mcp` runs it without installing. To run the latest commit instead of a release, use `pipx install git+https://github.com/vibheksoni/stealth-browser-mcp.git`.
+This puts a `my-browser-mcp` command on your `PATH`. Upgrade with `pipx upgrade my-browser-mcp`. `uvx my-browser-mcp` runs it without installing. To run the latest commit instead of a release, use `pipx install git+https://github.com/sylvain-reynaud/my-browser-mcp.git`.
 
 **From a clone (for development):**
 

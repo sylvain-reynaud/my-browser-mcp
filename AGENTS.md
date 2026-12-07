@@ -80,4 +80,4 @@ Set `MY_BROWSER_TESTS=1` to include tests that launch a real browser. Benchmark 
 
 ## Releasing
 
-Bump `__version__` in `src/my_browser_mcp/__init__.py`, then push a matching tag such as `v0.3.0`. The release workflow builds the sdist and wheel and publishes them to PyPI through trusted publishing in the `pypi` environment, which only accepts `v*` tags.
+Bump `__version__` in `src/my_browser_mcp/__init__.py`, then push a matching tag such as `v0.3.0`. The release workflow builds the sdist and wheel and publishes them to PyPI with the `PYPI_API_TOKEN` secret in the `pypi` environment, which only accepts `v*` tags.
