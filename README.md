@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vibheksoni/my-browser-mcp/master/media/MyBrowser-2.png" alt="My Browser MCP logo" width="200"/>
+<img src="https://raw.githubusercontent.com/vibheksoni/stealth-browser-mcp/master/media/MyBrowser-2.png" alt="My Browser MCP logo" width="200"/>
 
 # My Browser MCP
 
@@ -21,7 +21,7 @@ Navigate Cloudflare challenges, anti-bot checks, and login walls with real Chrom
 
 ## Sponsors
 
-<a href="https://go.nodemaven.com/stealthbrowsermcpreadmeoct"><img src="https://raw.githubusercontent.com/vibheksoni/my-browser-mcp/master/media/nodemaven-sponsor.png" alt="NodeMaven" width="100%"></a>
+<a href="https://go.nodemaven.com/stealthbrowsermcpreadmeoct"><img src="https://raw.githubusercontent.com/vibheksoni/stealth-browser-mcp/master/media/nodemaven-sponsor.png" alt="NodeMaven" width="100%"></a>
 
 [NodeMaven](https://go.nodemaven.com/stealthbrowsermcpreadmeoct) — The most efficient proxy provider for Web Scraping and Automation with the Highest Quality IP on the market.
 
@@ -33,11 +33,11 @@ Navigate Cloudflare challenges, anti-bot checks, and login walls with real Chrom
 - No KYC required
 - Unique free tools: Proxy Bandwidth Checker, Meta Tag Checker, IP Lookup and others!
 
-**Special codes for Anti-detection-browser-mcp users**
+**Special codes for My Browser MCP users**
 
-- `ANTI_DETECTIONMCP35` — 35% off to Mobile and Residential Proxies
-- `ANTI_DETECTIONMCP40` — 40% off to ISP (Static) Proxies
-- `ANTI_DETECTIONMCP2X`: 2X traffic for Black Friday
+- `STEALTHMCP35` — 35% off to Mobile and Residential Proxies
+- `STEALTHMCP40` — 40% off to ISP (Static) Proxies
+- `STEALTHMCP2X`: 2X traffic for Black Friday
 
 [Get started with NodeMaven](https://go.nodemaven.com/stealthbrowsermcpreadmeoct)
 
@@ -70,9 +70,9 @@ Navigate Cloudflare challenges, anti-bot checks, and login walls with real Chrom
 ## Demo
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/vibheksoni/my-browser-mcp/master/media/showcase-demo-full.gif" alt="My Browser MCP demo" width="800" style="border-radius: 8px;">
+<img src="https://raw.githubusercontent.com/vibheksoni/stealth-browser-mcp/master/media/showcase-demo-full.gif" alt="My Browser MCP demo" width="800" style="border-radius: 8px;">
 <br><br>
-<a href="https://raw.githubusercontent.com/vibheksoni/my-browser-mcp/master/media/Showcase%20My%20Browser%20Mcp.mp4" download>
+<a href="https://raw.githubusercontent.com/vibheksoni/stealth-browser-mcp/master/media/Showcase%20My%20Browser%20Mcp.mp4" download>
   <img src="https://img.shields.io/badge/Watch%20HD%20Video-red?style=for-the-badge&logo=video&logoColor=white" alt="Watch HD Video">
 </a>
 </div>
@@ -224,7 +224,7 @@ fastmcp install cursor src/server.py --with-requirements requirements.txt
 
 Restart your MCP client and ask your agent:
 
-> Use anti-detection-browser to navigate to https://example.com and take a screenshot.
+> Use my-browser-mcp to navigate to https://example.com and take a screenshot.
 
 ---
 
@@ -361,7 +361,7 @@ client = Client(
 
 | Tool | Description |
 |------|-------------|
-| `spawn_browser()` | Create a my browser instance |
+| `spawn_browser()` | Create a browser instance |
 | `list_instances()` | List active browser sessions |
 | `close_instance()` | Clean shutdown of a browser |
 | `get_instance_state()` | Full browser state information |
@@ -618,10 +618,10 @@ All driven from a single AI agent conversation.
 ## Showcase
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/vibheksoni/my-browser-mcp/master/media/AugmentHeroClone.PNG" alt="Augment Code Hero Recreation" width="700" style="border-radius: 8px;">
+<img src="https://raw.githubusercontent.com/vibheksoni/stealth-browser-mcp/master/media/AugmentHeroClone.PNG" alt="Augment Code Hero Recreation" width="700" style="border-radius: 8px;">
 </div>
 
-**Augment Code hero clone** - A user asked Claude to clone the hero section from [augmentcode.com](https://www.augmentcode.com/). The agent spawned a my browser, navigated to the site, extracted the complete element via CDP (styles, structure, assets), and generated a pixel-accurate HTML recreation with responsive design and animations. The entire process took under two minutes of conversation.
+**Augment Code hero clone** - A user asked Claude to clone the hero section from [augmentcode.com](https://www.augmentcode.com/). The agent spawned a browser, navigated to the site, extracted the complete element via CDP (styles, structure, assets), and generated a pixel-accurate HTML recreation with responsive design and animations. The entire process took under two minutes of conversation.
 
 [View the recreation](https://github.com/vibheksoni/stealth-browser-mcp/blob/master/demo/augment-hero-recreation.html) | [Full walkthrough](https://github.com/vibheksoni/stealth-browser-mcp/blob/master/demo/augment-hero-clone.md)
 

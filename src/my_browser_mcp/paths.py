@@ -7,6 +7,7 @@ from typing import Optional
 
 APP_NAME = "my-browser-mcp"
 DATA_DIR_ENV = "MY_BROWSER_MCP_DATA_DIR"
+LEGACY_DATA_DIR_ENV = "STEALTH_BROWSER_MCP_DATA_DIR"
 PACKAGE_DIR = Path(__file__).resolve().parent
 
 
@@ -50,7 +51,7 @@ def data_dir() -> Path:
     Returns:
         Path: Absolute data directory.
     """
-    configured = os.getenv(DATA_DIR_ENV, "").strip()
+    configured = (os.getenv(DATA_DIR_ENV) or os.getenv(LEGACY_DATA_DIR_ENV) or "").strip()
     if configured:
         return Path(configured).expanduser().resolve()
     return source_checkout_root() or user_data_dir()

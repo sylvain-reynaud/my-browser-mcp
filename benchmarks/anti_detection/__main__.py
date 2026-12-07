@@ -21,7 +21,7 @@ from .results import TargetResult, load_runs, save_run
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_RESULTS_DIR = ROOT / "docs" / "anti-detection-results"
 DEFAULT_REPORT = ROOT / "ANTI_DETECTION_TESTS.md"
-DEFAULT_LOCAL_OUTPUT = ROOT / ".anti_detection-results"
+DEFAULT_LOCAL_OUTPUT = ROOT / ".anti-detection-results"
 
 
 def print_progress(result: TargetResult) -> None:

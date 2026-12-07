@@ -70,6 +70,7 @@ def parse_bool_env(name: str, default: bool = False) -> bool:
 
 DEBUG_LOGGING_ENABLED = (
     parse_bool_env("MY_BROWSER_DEBUG", default=False)
+    or parse_bool_env("STEALTH_BROWSER_DEBUG", default=False)
     or parse_bool_env("DEBUG", default=False)
 )
 HTTP_AUTH_TOKEN = get_http_auth_token()

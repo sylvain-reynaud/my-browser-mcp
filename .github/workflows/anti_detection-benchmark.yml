@@ -107,15 +107,15 @@ jobs:
 
       - name: Store results and render report
         run: |
-          mkdir -p docs/anti_detection-results
-          cp incoming/*.json docs/anti_detection-results/
+          mkdir -p docs/anti-detection-results
+          cp incoming/*.json docs/anti-detection-results/
           python -m benchmarks.anti_detection render
 
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/anti_detection-results ANTI_DETECTION_TESTS.md
+          git add docs/anti-detection-results ANTI_DETECTION_TESTS.md
           if git diff --cached --quiet; then
             echo "No result changes to commit"
             exit 0
