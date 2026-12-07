@@ -30,7 +30,7 @@ jobs:
     timeout-minutes: 10
     environment:
       name: pypi
-      url: https://pypi.org/project/browserstealthmcp/
+      url: https://pypi.org/project/my-browser-mcp/
     permissions:
       id-token: write
     steps:
