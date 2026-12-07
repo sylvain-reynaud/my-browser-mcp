@@ -156,19 +156,22 @@ async def app_lifespan(server):
 mcp = FastMCP(
     name="Browser Automation MCP",
     instructions="""
-    This MCP server provides undetectable browser automation using nodriver (CDP-based).
-    
-    Key features:
-    - Spawn and manage multiple browser instances
-    - Navigate and interact with web pages
-    - Query and manipulate DOM elements
-    - Intercept and analyze network traffic
-    - Execute JavaScript in page context
-    - Manage cookies and storage
-    
-    Instances are built to avoid common bot detection, with trusted input
-    events and a clean headless fingerprint. Measured results against public
-    detection pages are published in ANTI_DETECTION_TESTS.md.
+    This MCP server is an automated browser (nodriver, CDP-based) that you
+    use the way a person sits in front of a browser: open a window, go to a
+    page, look at it, click, type, scroll, switch tabs. No human is operating
+    it; every action is carried out by the automation.
+
+    What you can do:
+    - Open and close browser windows and tabs
+    - Go to pages and move back and forward
+    - Look at a page: read its text, take a screenshot, find things on it
+    - Click, type, paste, press keys, pick options, scroll
+    - Go under the hood when needed: network traffic, JavaScript, cookies
+      and storage
+
+    Input is sent as trusted events, like a real mouse and keyboard, and
+    instances are built to avoid common bot detection. Measured results
+    against public detection pages are published in ANTI_DETECTION_TESTS.md.
     """,
     auth=create_http_auth_provider(HTTP_AUTH_TOKEN),
     lifespan=app_lifespan,
@@ -232,7 +235,7 @@ async def spawn_browser(
     sandbox: Optional[Any] = None
 ) -> Dict[str, Any]:
     """
-    Spawn a new browser instance.
+    Open a new browser window (a new automated browser instance).
 
     Args:
         headless (bool): Run in headless mode. The server may be set to always or never run headless; the returned `headless` value is the mode in use.
@@ -297,7 +300,7 @@ async def spawn_browser(
 @section_tool("browser-management")
 async def list_instances() -> List[Dict[str, Any]]:
     """
-    List all active browser instances.
+    See which browser windows are open (all active instances).
 
     Returns:
         List[Dict[str, Any]]: List of browser instances with their current state.
@@ -328,7 +331,7 @@ async def list_instances() -> List[Dict[str, Any]]:
 @section_tool("browser-management")
 async def close_instance(instance_id: str) -> bool:
     """
-    Close a browser instance.
+    Close a browser window (ends the instance).
 
     Args:
         instance_id (str): Browser instance ID.
@@ -341,7 +344,7 @@ async def close_instance(instance_id: str) -> bool:
 @section_tool("browser-management")
 async def get_instance_state(instance_id: str) -> Optional[Dict[str, Any]]:
     """
-    Get detailed state of a browser instance.
+    Check where a browser window is at: its current page, title and state.
 
     Args:
         instance_id (str): Browser instance ID.
@@ -363,7 +366,7 @@ async def navigate(
     referrer: Optional[str] = None
 ) -> Dict[str, Any]:
     """
-    Navigate to a URL.
+    Go to a web address, like typing it in the address bar.
 
     Args:
         instance_id (str): Browser instance ID.
@@ -388,7 +391,7 @@ async def navigate(
 @section_tool("browser-management")
 async def go_back(instance_id: str) -> bool:
     """
-    Navigate back in history.
+    Go back to the previous page, like the Back button.
 
     Args:
         instance_id (str): Browser instance ID.
@@ -405,7 +408,7 @@ async def go_back(instance_id: str) -> bool:
 @section_tool("browser-management")
 async def go_forward(instance_id: str) -> bool:
     """
-    Navigate forward in history.
+    Go forward again, like the Forward button.
 
     Args:
         instance_id (str): Browser instance ID.
@@ -422,7 +425,7 @@ async def go_forward(instance_id: str) -> bool:
 @section_tool("browser-management")
 async def reload_page(instance_id: str, ignore_cache: bool = False) -> bool:
     """
-    Reload the current page.
+    Refresh the current page.
 
     Args:
         instance_id (str): Browser instance ID.
@@ -446,7 +449,7 @@ async def query_elements(
     limit: Optional[Any] = None
 ) -> List[Dict[str, Any]]:
     """
-    Query DOM elements.
+    Find things on the page (buttons, links, fields) by querying DOM elements.
 
     Args:
         instance_id (str): Browser instance ID.
@@ -488,7 +491,7 @@ async def click_element(
     timeout: int = 10000
 ) -> bool:
     """
-    Click an element.
+    Click on something on the page.
 
     Args:
         instance_id (str): Browser instance ID.
@@ -517,7 +520,7 @@ async def type_text(
     shift_enter: bool = False
 ) -> bool:
     """
-    Type text into an input field with trusted keyboard events.
+    Type text into a field key by key, like on a keyboard (trusted keyboard events).
 
     Every character produces keydown, keypress, input, and keyup events.
 
@@ -548,7 +551,7 @@ async def paste_text(
     clear_first: bool = True
 ) -> bool:
     """
-    Paste text instantly into an input field.
+    Paste text into a field in one go.
 
     Args:
         instance_id (str): Browser instance ID.
@@ -574,7 +577,7 @@ async def press_key(
     delay_ms: int = 50
 ) -> Dict[str, Any]:
     """
-    Press a real key using trusted CDP key events.
+    Press a key on the keyboard (trusted CDP key events).
 
     Sends Input.dispatchKeyEvent keyDown/keyUp pairs, so the page sees trusted
     events. Use this for control keys such as Enter, Tab, Escape, and the
@@ -609,7 +612,7 @@ async def file_upload(
     paths: List[str]
 ) -> Dict[str, Any]:
     """
-    Upload allowed local files to a <input type="file"> element via CDP DOM.setFileInputFiles.
+    Choose files to upload in a file field (allowed local files, set on an <input type="file"> via CDP DOM.setFileInputFiles).
 
     Resolves the actual file input even if the selector matches a wrapper element
     (Workday/Ashby/LinkedIn often hide the real input behind a styled button).
@@ -637,7 +640,7 @@ async def select_option(
     index: Optional[Any] = None
 ) -> bool:
     """
-    Select an option from a dropdown.
+    Pick an option in a dropdown list.
 
     Args:
         instance_id (str): Browser instance ID.
@@ -668,7 +671,7 @@ async def get_element_state(
     selector: str
 ) -> Dict[str, Any]:
     """
-    Get complete state of an element.
+    Look closely at one thing on the page: is it visible, enabled, what it contains.
 
     Args:
         instance_id (str): Browser instance ID.
@@ -691,7 +694,7 @@ async def wait_for_element(
     text_content: Optional[str] = None
 ) -> bool:
     """
-    Wait for an element to appear.
+    Wait until something shows up on the page.
 
     Args:
         instance_id (str): Browser instance ID.
@@ -718,7 +721,7 @@ async def scroll_page(
     smooth: bool = True
 ) -> bool:
     """
-    Scroll the page.
+    Scroll the page up or down.
 
     Args:
         instance_id (str): Browser instance ID.
@@ -777,7 +780,7 @@ async def get_page_content(
     include_frames: bool = False
 ) -> Dict[str, Any]:
     """
-    Get page HTML and text content.
+    Read the page: its text and HTML.
 
     Args:
         instance_id (str): Browser instance ID.
@@ -807,7 +810,7 @@ async def take_screenshot(
     max_width: Optional[int] = None
 ) -> Union[str, ToolResult]:
     """
-    Take a screenshot of the page.
+    Look at the page as it appears on screen (takes a screenshot).
 
     The image is returned as MCP image content with metadata. It is scaled
     down, keeping its aspect ratio, when it is wider than max_width, longer
@@ -1365,7 +1368,7 @@ async def get_debug_lock_status() -> Dict[str, Any]:
 @section_tool("tabs")
 async def list_tabs(instance_id: str) -> List[Dict[str, str]]:
     """
-    List all tabs for a browser instance.
+    See which tabs are open in a browser window.
 
     Args:
         instance_id (str): Browser instance ID.
@@ -1382,7 +1385,7 @@ async def switch_tab(
     tab_id: str
 ) -> bool:
     """
-    Switch to a specific tab by bringing it to front.
+    Switch to another tab, bringing it to the front.
 
     Args:
         instance_id (str): Browser instance ID.
@@ -1400,7 +1403,7 @@ async def close_tab(
     tab_id: str
 ) -> bool:
     """
-    Close a specific tab.
+    Close a tab.
 
     Args:
         instance_id (str): Browser instance ID.
@@ -1415,7 +1418,7 @@ async def close_tab(
 @section_tool("tabs")
 async def get_active_tab(instance_id: str) -> Dict[str, Any]:
     """
-    Get information about the currently active tab.
+    See which tab is currently in front.
 
     Args:
         instance_id (str): Browser instance ID.
@@ -1446,7 +1449,7 @@ async def new_tab(
     url: str = "about:blank"
 ) -> Dict[str, Any]:
     """
-    Open a new tab in the browser instance.
+    Open a new tab in the browser window.
 
     Args:
         instance_id (str): Browser instance ID.
