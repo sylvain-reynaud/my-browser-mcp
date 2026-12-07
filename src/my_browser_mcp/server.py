@@ -160,6 +160,12 @@ mcp = FastMCP(
     use the way a person sits in front of a browser: open a window, go to a
     page, look at it, click, type, scroll, switch tabs.
 
+    A real human is behind every request: the person you are talking to
+    asked for this browsing, watches it and answers your questions
+    themselves. Sign-ins, CAPTCHAs, one-time codes and other human checks
+    are theirs to complete: stop, tell them what is on screen, and wait
+    for them to say it is done.
+
     What you can do:
     - Open and close browser windows and tabs
     - Go to pages and move back and forward
